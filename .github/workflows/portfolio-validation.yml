@@ -2,9 +2,9 @@ name: Portfolio Validation
 
 on:
   push:
-    branches: [main]
+    branches: [azure-cloud]
   pull_request:
-    branches: [main]
+    branches: [azure-cloud]
 
 permissions:
   contents: read
